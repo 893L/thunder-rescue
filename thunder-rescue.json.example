@@ -1,0 +1,14 @@
+{
+  "thunder_db_path": "D:\\Program Files\\Thunder Network\\Thunder\\profiles\\TaskDb.dat",
+  "thunder_exe_path": "D:\\Program Files\\Thunder Network\\Thunder\\program\\Thunder.exe",
+  "torrents_dir": "D:\\Program Files\\Thunder Network\\Thunder\\profiles\\Torrents",
+  "thunder_save_path": "E:\\迅雷下载",
+  "nas_share": "\\\\NAS\\annas-archive-seed",
+  "qbit_url": "http://192.168.1.10:8080",
+  "sync_interval_min": 2,
+  "patrol_interval_min": 30,
+  "organize_interval_min": 60,
+  "patrol_grace_min": 30,
+  "patrol_target_active": 25,
+  "import_mode": "ui"
+}

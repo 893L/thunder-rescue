@@ -1,0 +1,5 @@
+thunder-rescue.exe
+thunder-rescue.json
+thunder_rescue_state.json
+*.part
+dist/
